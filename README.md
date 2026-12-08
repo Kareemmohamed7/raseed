@@ -1,11 +1,21 @@
-# رصيد — إدارة المخزون والمنصات
+# Raseed · رصيد
 
-نسخة من الملفات المنشورة على: https://raseed-tan.vercel.app
+Arabic RTL inventory and sales-channel dashboard: stock levels, orders and platform sync in a single-page app.
 
-التحميل اتعمل يوم 7 ديسمبر 2026 من نفس الموقع الشغّال. الملفات هنا هي اللي المتصفح بيحمّلها فعلًا، من غير أي تعديل.
+![Raseed · رصيد preview](docs/preview.png)
 
-لوحة إدارة مخزون ومزامنة منصات، الصفحة كلها في ملف واحد مدمج.
+**Live:** https://raseed-tan.vercel.app
 
-## ملاحظات
-- الموقع ده نسخة ثابتة. أي تعديل في الملفات دي مش بيتنشر على الموقع لوحده.
-- لو عايز تشغّله محليًا: افتح index.html في المتصفح، أو شغّل سيرفر محلي في نفس الفولدر.
+## What it does
+
+- Stock levels across items
+- Orders and sales channels
+- Dashboard view of the whole shop
+
+## Stack
+
+`HTML/CSS/JavaScript` · `Single-page build`
+
+## Notes
+
+This repo holds the files exactly as published on the live site.
